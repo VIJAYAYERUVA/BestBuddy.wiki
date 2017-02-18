@@ -8,7 +8,8 @@
 
 ## 3. Design: 
 
-a. Wire Frames:
+### a. Wire Frames:
+
 ![home](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/WireFrames/Home.jpg)
 
 ![Voice](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/WireFrames/Voice.jpg)
@@ -34,7 +35,5 @@ c. Write User Stories: [link to the document](https://github.com/VIJAYAYERUVA/Be
 ![7](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ApplicationScreenshots/7.png)
 
 ## 6. Created Issues for Increment1 and moved to the board:
-
-[Issues](https://github.com/VIJAYAYERUVA/BestBuddy/issues)
 
 [Board](https://github.com/VIJAYAYERUVA/BestBuddy/issues#boards?repos=82350248)
