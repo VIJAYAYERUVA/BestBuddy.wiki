@@ -1,5 +1,5 @@
 # Increment 2:
-### 1. Revised Project Proposal: [link to document](ccc)
+### 1. Revised Project Proposal: [link to document](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/Project%20Plan%20Increment2.doc)
 ### 2. Second Increment Report: [link to document](ccc)
 ### 3. Design:
 **a. Wireframes:**
