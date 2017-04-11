@@ -18,7 +18,9 @@
 
 **c. Write User Stories:** [link to document](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/User%20Stories%20Increment2.docx)
 
-### 3. Source code and Implementation: [Link to the code] (https://github.com/VIJAYAYERUVA/BestBuddy/tree/master/Sourcecode/ASE_Increment3)
+### 3. Source code and Implementation:
+
+[Link to the code](https://github.com/VIJAYAYERUVA/BestBuddy/tree/master/Sourcecode/ASE_Increment3)
 
 ![1](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ASE_Increment3/1.jpg)
 
@@ -41,7 +43,3 @@
 ![1](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ApplicationScreenshots/Inc2_2.JPG)
 
 ![1](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ApplicationScreenshots/Inc2_3.JPG)
-
-### 5. Created Issues for Increment 3 and moved to the board:
-
-[Board] (https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ApplicationScreenshots/Inc2_1.JPG#boards?repos=82350248)
