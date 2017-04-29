@@ -42,9 +42,9 @@
 
 ![1](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ASE_Increment4/UI1.jpg)
 
-![1](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ASE_Increment4/UI1.jpg)
+![1](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ASE_Increment4/UI2.jpg)
 
-![1](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ASE_Increment4/UI1.jpg)
+![1](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ASE_Increment4/UI3.jpg)
 
 ### 6. Project Management:
 
