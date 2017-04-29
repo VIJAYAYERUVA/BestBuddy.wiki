@@ -1,6 +1,6 @@
-# Increment 3:
+# Increment4:
 
-### 1. Project Increment 4/Final Increment: [link to document](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ASE_Increment4/CS5551_Project_Report_Increment4.doc)
+### 1. Increment 4/Final Increment: [link to document](https://github.com/VIJAYAYERUVA/BestBuddy/blob/master/Documentation/ASE_Increment4/CS5551_Project_Report_Increment4.doc)
 
 ### 2. Detail Design of Features:
 
